@@ -5,4 +5,4 @@ Uses a Softmax layer at the end to generate a loss value for the network's predi
 
 Also used KNN as a baseline to evaluate the network's performance. Used random sampling within a range to choose learning rate and regularization strength.
 
-See the end of two_layer_net.ipynb for sample results
+See the end of two_layer_net.ipynb for sample results.
